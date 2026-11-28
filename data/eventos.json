@@ -1,6 +1,48 @@
 {
- "geradoEm": "2026-11-26T23:53:35.638Z",
+ "geradoEm": "2026-11-28T22:10:07.936Z",
  "eventos": [
+  {
+   "id": 268287,
+   "name": "CORRIDA SOLIDÁRIA LIVE 2026 - VILA VELHA",
+   "path": "20261128-corrida-solidaria-live-2026-vila-velha-vila-velha-17215",
+   "date": "2026-11-28",
+   "city": "Vila Velha",
+   "uf": "ES",
+   "photos": 61830,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/logos/20261022154315268287.png",
+    "kind": "logo"
+   },
+   "store": "bilate"
+  },
+  {
+   "id": 302144,
+   "name": "TREINO ORLA DE VILA VELHA - SÁBADO  28-11-26 - MANHÃ",
+   "path": "20261128-treino-orla-de-vila-velha-sabado-28-11-26-manha-vila-velha-1062",
+   "date": "2026-11-28",
+   "city": "Vila Velha",
+   "uf": "ES",
+   "photos": 107518,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/banners/20261128130036PHOTO-2026-08-17-13-00-55.jpg",
+    "kind": "photo"
+   },
+   "store": "bilate"
+  },
+  {
+   "id": 310496,
+   "name": "TREINOS ORLA DE CAMBURI - SÁBADO 28-11-2026 - MANHÃ",
+   "path": "20261128-treinos-orla-de-camburi-sabado-28-11-2026-manha-vitoria-15796",
+   "date": "2026-11-28",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 458894,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/banners/20261128121457SABADO-MANHA.jpg",
+    "kind": "photo"
+   },
+   "store": "ppbi"
+  },
   {
    "id": 310487,
    "name": "TREINOS ORLA DE CAMBURI - QUINTA 26-11-2026 - MANHÃ",
