@@ -1,6 +1,48 @@
 {
- "geradoEm": "2026-11-28T22:10:07.936Z",
+ "geradoEm": "2026-11-29T22:11:17.599Z",
  "eventos": [
+  {
+   "id": 289609,
+   "name": "CORRIDA GRUPO ÁGUIA BRANCA 2026 - VITÓRIA",
+   "path": "20261129-corrida-grupo-aguia-branca-2026-vitoria-vitoria-17215",
+   "date": "2026-11-29",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 230294,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/logos/202611261412168f57c216-logo-289609.png",
+    "kind": "logo"
+   },
+   "store": "ppbi"
+  },
+  {
+   "id": 296690,
+   "name": "RADICAL RACE 2026 - CORRIDA DE OBSTÁCULOS",
+   "path": "20261129-radical-race-2026-corrida-de-obstaculos-viana-620",
+   "date": "2026-11-29",
+   "city": "Viana",
+   "uf": "ES",
+   "photos": 268333,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/logos/2026112308302973c0b71f-logo-296690.png",
+    "kind": "logo"
+   },
+   "store": "bilate"
+  },
+  {
+   "id": 310498,
+   "name": "TREINOS ORLA DE CAMBURI - DOMINGO 29-11-2026 - MANHÃ",
+   "path": "20261129-treinos-orla-de-camburi-domingo-29-11-2026-manha-vitoria-15796",
+   "date": "2026-11-29",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 371539,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/banners/20261129164647DOMINGO-MANHA.jpg",
+    "kind": "photo"
+   },
+   "store": "bilate"
+  },
   {
    "id": 268287,
    "name": "CORRIDA SOLIDÁRIA LIVE 2026 - VILA VELHA",
@@ -30,13 +72,27 @@
    "store": "bilate"
   },
   {
+   "id": 310497,
+   "name": "TREINOS NOTURNO ORLA DE CAMBURI - SÁBADO 28-11-2026 - TARDE E NOITE",
+   "path": "20261128-treinos-noturno-orla-de-camburi-sabado-28-11-2026-tarde-e-noite-vitoria-15796",
+   "date": "2026-11-28",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 7247,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/banners/20261128222312SABADO-MANHA.jpg",
+    "kind": "photo"
+   },
+   "store": "bilate"
+  },
+  {
    "id": 310496,
    "name": "TREINOS ORLA DE CAMBURI - SÁBADO 28-11-2026 - MANHÃ",
    "path": "20261128-treinos-orla-de-camburi-sabado-28-11-2026-manha-vitoria-15796",
    "date": "2026-11-28",
    "city": "Vitória",
    "uf": "ES",
-   "photos": 458894,
+   "photos": 458889,
    "cover": {
     "url": "https://cdn.focoradical.com.br/newfoco/banners/20261128121457SABADO-MANHA.jpg",
     "kind": "photo"
