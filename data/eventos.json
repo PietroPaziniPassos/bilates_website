@@ -1,6 +1,34 @@
 {
- "geradoEm": "2026-12-01T05:52:14.859Z",
+ "geradoEm": "2026-12-02T13:08:10.138Z",
  "eventos": [
+  {
+   "id": 313281,
+   "name": "TREINOS ORLA DE CAMBURI - QUARTA 02-12-2026 - MANHÃ",
+   "path": "20261202-treinos-orla-de-camburi-quarta-02-12-2026-manha-vitoria-15796",
+   "date": "2026-12-02",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 29665,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/competitioncontracts/20240807161334Treinos.svg",
+    "kind": "icon"
+   },
+   "store": "bilate"
+  },
+  {
+   "id": 313279,
+   "name": "TREINOS ORLA DE CAMBURI - TERÇA 01-12-2026 - MANHÃ",
+   "path": "20261201-treinos-orla-de-camburi-terca-01-12-2026-manha-vitoria-15796",
+   "date": "2026-12-01",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 159419,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/banners/20261201122556IMG2010.jpeg",
+    "kind": "photo"
+   },
+   "store": "bilate"
+  },
   {
    "id": 289609,
    "name": "CORRIDA GRUPO ÁGUIA BRANCA 2026 - VITÓRIA",
@@ -22,7 +50,7 @@
    "date": "2026-11-29",
    "city": "Viana",
    "uf": "ES",
-   "photos": 321957,
+   "photos": 322018,
    "cover": {
     "url": "https://cdn.focoradical.com.br/newfoco/logos/2026112308302973c0b71f-logo-296690.png",
     "kind": "logo"
