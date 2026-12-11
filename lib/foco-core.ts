@@ -34,7 +34,8 @@ const Competition = z.object({
 
 const CompetitionPage = z.object({
   items: z.array(z.unknown()),
-  _meta: z.object({ pageCount: z.number().int().min(0), totalCount: z.number().int().min(0) }),
+  // Em 2026-12-03 a Foco trocou pageCount/totalCount por hasNext: não há mais total de páginas.
+  _meta: z.object({ hasNext: z.boolean() }),
 });
 
 type Competition = z.infer<typeof Competition>;
@@ -64,7 +65,7 @@ export async function fetchStorePage(
     });
     if (res.ok) {
       const data = CompetitionPage.parse(await res.json());
-      return { items: parseItems(host, data.items), pageCount: data._meta.pageCount };
+      return { items: parseItems(host, data.items), hasNext: data._meta.hasNext };
     }
     const retryable = res.status === 429 || res.status >= 500;
     if (!retryable || attempt >= retryDelaysMs.length) {

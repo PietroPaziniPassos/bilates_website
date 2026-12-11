@@ -17,6 +17,8 @@ import { STORES } from "../lib/site";
 
 const FILE = path.join(process.cwd(), "data", "eventos.json");
 const RETRY_DELAYS_MS = [8_000, 20_000, 45_000];
+// Trava contra hasNext preso em true: a maior loja tem ~15 páginas.
+const MAX_PAGES = 60;
 const completo = process.argv.includes("--completo");
 
 async function readCurrent(): Promise<FocoEvent[]> {
@@ -35,15 +37,17 @@ async function main() {
 
   let first = true;
   for (const store of STORES) {
-    let pageCount = 1;
-    for (let page = 1; page <= (completo ? pageCount : 1); page++) {
+    let page = 0;
+    let hasNext = true;
+    while (hasNext && (completo || page < 1)) {
+      if (++page > MAX_PAGES) throw new Error(`${store.host}: hasNext ainda true depois de ${MAX_PAGES} páginas`);
       if (!first) await sleep(REQUEST_GAP_MS);
       first = false;
       const result = await fetchStorePage(store.host, page, { retryDelaysMs: RETRY_DELAYS_MS });
-      pageCount = result.pageCount;
+      hasNext = result.hasNext;
       mergeStoreItems(byId, store.key, result.items);
     }
-    console.log(`${store.host}: ${completo ? `${pageCount} páginas` : "página 1"}`);
+    console.log(`${store.host}: ${completo ? `${page} páginas` : "página 1"}`);
   }
 
   const eventos = sortEvents(byId.values());
