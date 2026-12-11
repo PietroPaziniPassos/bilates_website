@@ -6,8 +6,8 @@ import { addDays, dayParts, fullDateLabel, monthLabel, todayInBrazil } from "@/l
 import type { FocoEvent } from "@/lib/foco";
 import { DatePicker } from "./date-picker";
 import { EventCard } from "./event-card";
-import { NEARBY, PlacePicker } from "./place-picker";
-import { useNearby } from "./use-nearby";
+import { PlacePicker, type StateGroup } from "./place-picker";
+import { useHomeState } from "./use-home-state";
 
 const PAGE_SIZE = 24;
 const STRIP_DAYS = 14;
@@ -40,27 +40,36 @@ export function EventFinder({ events, children }: { events: FocoEvent[]; childre
     const dia = params.get("dia") ?? params.get("de") ?? "";
     /* eslint-disable react-hooks/set-state-in-effect -- leitura única da URL após hidratar */
     if (params.get("q")) setQuery(params.get("q")!);
-    if (params.get("local")) setPlace(params.get("local")!);
+    // `perto` era o filtro de 50 km, trocado pelo estado em 2026-12-11: o link antigo abre sem filtro.
+    const local = params.get("local");
+    if (local && local !== "perto") setPlace(local);
     if (ISO_DATE.test(dia)) setDay(dia);
     /* eslint-enable react-hooks/set-state-in-effect */
     hydratedFromUrl.current = true;
   }, []);
 
-  const places = useMemo(() => {
-    const counts = new Map<string, number>();
+  const states = useMemo(() => {
+    const byUf = new Map<string, { count: number; cities: Map<string, number> }>();
     for (const e of events) {
-      if (!e.city) continue;
-      const key = `${e.city}|${e.uf}`;
-      counts.set(key, (counts.get(key) ?? 0) + 1);
+      if (!e.uf) continue;
+      const group = byUf.get(e.uf) ?? { count: 0, cities: new Map<string, number>() };
+      group.count++;
+      if (e.city) {
+        const key = `${e.city}|${e.uf}`;
+        group.cities.set(key, (group.cities.get(key) ?? 0) + 1);
+      }
+      byUf.set(e.uf, group);
     }
-    return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt-BR"));
+    const byCount = (a: [string, number], b: [string, number]) => b[1] - a[1] || a[0].localeCompare(b[0], "pt-BR");
+    return [...byUf.entries()]
+      .map(([uf, g]): StateGroup => ({ uf, count: g.count, cities: [...g.cities.entries()].sort(byCount) }))
+      .sort((a, b) => b.count - a.count || a.uf.localeCompare(b.uf));
   }, [events]);
 
-  const nearby = useNearby(places, {
-    // Ao abrir, só liga se o atleta não chegou por um link com local escolhido; no toque, liga sempre.
-    onFound: (manual) => setPlace((p) => (manual || p === "" ? NEARBY : p)),
-    onLost: () => setPlace((p) => (p === NEARBY ? "" : p)),
-  });
+  const ufsWithEvents = useMemo(() => new Set(states.map((s) => s.uf)), [states]);
+
+  // Ao abrir, só liga se o atleta não chegou por um link com local escolhido; no toque, liga sempre.
+  const homeState = useHomeState(ufsWithEvents, (uf, manual) => setPlace((p) => (manual || p === "" ? uf : p)));
 
   useEffect(() => {
     if (!hydratedFromUrl.current) return;
@@ -90,16 +99,16 @@ export function EventFinder({ events, children }: { events: FocoEvent[]; childre
     const terms = normalize(deferredQuery).split(/\s+/).filter(Boolean);
     return events.filter((e) => {
       if (day && e.date !== day) return false;
-      if (place === NEARBY) {
-        if (nearby.nearbyPlaces && !nearby.nearbyPlaces.has(`${e.city}|${e.uf}`)) return false;
-      } else if (place && `${e.city}|${e.uf}` !== place) return false;
+      if (place) {
+        if (place.includes("|") ? `${e.city}|${e.uf}` !== place : e.uf !== place) return false;
+      }
       if (terms.length) {
         const haystack = searchIndex.get(e.id)!;
         if (!terms.every((t) => haystack.includes(t))) return false;
       }
       return true;
     });
-  }, [events, searchIndex, deferredQuery, place, nearby.nearbyPlaces, day]);
+  }, [events, searchIndex, deferredQuery, place, day]);
 
   const shown = filtered.slice(0, visible);
   const groups: { month: string; events: FocoEvent[] }[] = [];
@@ -164,9 +173,9 @@ export function EventFinder({ events, children }: { events: FocoEvent[]; childre
             </div>
             <PlacePicker
               value={place}
-              places={places}
+              states={states}
               total={events.length}
-              nearby={nearby}
+              homeState={homeState}
               onChange={(next) => {
                 resetPaging();
                 setPlace(next);
