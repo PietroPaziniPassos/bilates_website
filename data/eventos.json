@@ -1,6 +1,62 @@
 {
- "geradoEm": "2026-12-12T07:45:17.610Z",
+ "geradoEm": "2026-12-13T05:59:09.799Z",
  "eventos": [
+  {
+   "id": 313364,
+   "name": "2ª CÃOMINHADA MPES E REDE TRIBUNA - VITÓRIA",
+   "path": "20261213-2a-caominhada-mpes-e-rede-tribuna-vitoria-vitoria-17215",
+   "date": "2026-12-13",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 0,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/logos/202612081514138edf053a-logo-313364.png",
+    "kind": "logo"
+   },
+   "store": "bilate"
+  },
+  {
+   "id": 299550,
+   "name": "CORRIDA DO SAMBA EXTRABOM (ETAPA BOA VISTA) - NOTURNA",
+   "path": "20261212-corrida-do-samba-extrabom-etapa-boa-vista-cariacica-cariacica-17215",
+   "date": "2026-12-12",
+   "city": "Cariacica",
+   "uf": "ES",
+   "photos": 100829,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/logos/20261207150004d36a2701-logo-299550.png",
+    "kind": "logo"
+   },
+   "store": "bilate"
+  },
+  {
+   "id": 308617,
+   "name": "MAHALO RUN 2026 - MARATAIZES",
+   "path": "20261212-mahalo-run-2026-marataizes-17215",
+   "date": "2026-12-12",
+   "city": "Marataizes",
+   "uf": "ES",
+   "photos": 53577,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/logos/20261207145936511b254c-logo-308617.png",
+    "kind": "logo"
+   },
+   "store": "ppbi"
+  },
+  {
+   "id": 316460,
+   "name": "TREINOS ORLA DE CAMBURI - SÁBADO 12-12-2026 - MANHÃ",
+   "path": "20261212-treinos-orla-de-camburi-sabado-12-12-2026-manha-vitoria-15796",
+   "date": "2026-12-12",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 391826,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/banners/20261212123752SABADO-MANHA.jpg",
+    "kind": "photo"
+   },
+   "store": "ppbi"
+  },
   {
    "id": 316456,
    "name": "TREINOS NOTURNO ORLA DE CAMBURI - QUINTA 10-12-2026 - TARDE E NOITE",
