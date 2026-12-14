@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-13T05:59:09.799Z",
+ "geradoEm": "2026-12-14T05:43:08.709Z",
  "eventos": [
   {
    "id": 313364,
@@ -8,12 +8,54 @@
    "date": "2026-12-13",
    "city": "Vitória",
    "uf": "ES",
-   "photos": 0,
+   "photos": 30606,
    "cover": {
     "url": "https://cdn.focoradical.com.br/newfoco/logos/202612081514138edf053a-logo-313364.png",
     "kind": "logo"
    },
    "store": "bilate"
+  },
+  {
+   "id": 285991,
+   "name": "DANI-SE VOU CORRER 2026 - VITÓRIA",
+   "path": "20261213-dani-se-vou-correr-2026-vitoria-vitoria-1062",
+   "date": "2026-12-13",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 353834,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/logos/20261207124236e3fcab0b-logo-285991.png",
+    "kind": "logo"
+   },
+   "store": "bilate"
+  },
+  {
+   "id": 313865,
+   "name": "TREINOS NOTURNO ORLA DE CAMBURI - DOMINGO 13-12-2026- TARDE E NOITE",
+   "path": "20261213-treinos-noturno-orla-de-camburi-domingo-13-12-2026-tarde-e-noite-vitoria-21507",
+   "date": "2026-12-13",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 28819,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/competitioncontracts/20240807161334Treinos.svg",
+    "kind": "icon"
+   },
+   "store": "bilate"
+  },
+  {
+   "id": 316462,
+   "name": "TREINOS ORLA DE CAMBURI - DOMINGO 13-12-2026 - MANHÃ",
+   "path": "20261213-treinos-orla-de-camburi-domingo-13-12-2026-manha-vitoria-15796",
+   "date": "2026-12-13",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 546374,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/banners/20261213144655DOMINGO-MANHA.jpg",
+    "kind": "photo"
+   },
+   "store": "ppbi"
   },
   {
    "id": 299550,
@@ -22,7 +64,7 @@
    "date": "2026-12-12",
    "city": "Cariacica",
    "uf": "ES",
-   "photos": 100829,
+   "photos": 120310,
    "cover": {
     "url": "https://cdn.focoradical.com.br/newfoco/logos/20261207150004d36a2701-logo-299550.png",
     "kind": "logo"
@@ -36,7 +78,7 @@
    "date": "2026-12-12",
    "city": "Marataizes",
    "uf": "ES",
-   "photos": 53577,
+   "photos": 61731,
    "cover": {
     "url": "https://cdn.focoradical.com.br/newfoco/logos/20261207145936511b254c-logo-308617.png",
     "kind": "logo"
