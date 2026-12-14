@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-14T05:43:08.709Z",
+ "geradoEm": "2026-12-14T19:56:09.547Z",
  "eventos": [
   {
    "id": 313364,
@@ -4104,34 +4104,6 @@
    "store": "bilate"
   },
   {
-   "id": 247417,
-   "name": "TREINOS ORLA DE CAMBURI - DOMINGO 14-06-2026 - MANHÃ",
-   "path": "20260614-treinos-orla-de-camburi-domingo-14-06-2026-manha-vitoria-15796",
-   "date": "2026-06-14",
-   "city": "Vitória",
-   "uf": "ES",
-   "photos": 458340,
-   "cover": {
-    "url": "https://cdn.focoradical.com.br/newfoco/banners/20260614151420DOMINGO-MANHA.png",
-    "kind": "photo"
-   },
-   "store": "bilate"
-  },
-  {
-   "id": 247413,
-   "name": "TREINOS ORLA DE CAMBURI - SÁBADO 13-06-2026 - MANHÃ",
-   "path": "20260613-treinos-orla-de-camburi-sabado-13-06-2026-manha-vitoria-15796",
-   "date": "2026-06-13",
-   "city": "Vitória",
-   "uf": "ES",
-   "photos": 429037,
-   "cover": {
-    "url": "https://cdn.focoradical.com.br/newfoco/banners/20260613135416SABADO-MANHA.png",
-    "kind": "photo"
-   },
-   "store": "bilate"
-  },
-  {
    "id": 203854,
    "name": "CORRIDA DAS CONCHAS",
    "path": "20260614-corrida-das-conchas-piuma-844",
@@ -4617,20 +4589,6 @@
    "photos": 260204,
    "cover": {
     "url": "https://cdn.focoradical.com.br/newfoco/logos/20251216211130Natal-Vitoria-foco.png",
-    "kind": "logo"
-   },
-   "store": "bilate"
-  },
-  {
-   "id": 151168,
-   "name": "2ª CORRIDA DA POLÍCIA PENAL ES - VILA VELHA",
-   "path": "20251207-2a-corrida-da-policia-penal-es-vila-velha-vila-velha-620",
-   "date": "2025-12-14",
-   "city": "Vila Velha",
-   "uf": "ES",
-   "photos": 219070,
-   "cover": {
-    "url": "https://cdn.focoradical.com.br/newfoco/logos/20251209143339Foco-Logo-Corrida-Penal-Aplicaes.png",
     "kind": "logo"
    },
    "store": "bilate"
