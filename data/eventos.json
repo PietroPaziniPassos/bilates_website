@@ -1,6 +1,20 @@
 {
- "geradoEm": "2026-12-17T19:46:50.619Z",
+ "geradoEm": "2026-12-18T19:49:30.948Z",
  "eventos": [
+  {
+   "id": 319794,
+   "name": "TREINOS NOTURNO ORLA DE CAMBURI - QUINTA 17-12-2026 - TARDE E NOITE",
+   "path": "20261217-treinos-noturno-orla-de-camburi-quinta-17-12-2026-tarde-e-noite-vitoria-15796",
+   "date": "2026-12-17",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 69353,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/banners/20261214103743capa.jpg",
+    "kind": "photo"
+   },
+   "store": "bilate"
+  },
   {
    "id": 319780,
    "name": "TREINOS ORLA DE CAMBURI - QUINTA 17-12-2026 - MANHÃ",
