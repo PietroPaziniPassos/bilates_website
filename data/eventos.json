@@ -1,6 +1,62 @@
 {
- "geradoEm": "2026-12-18T19:49:30.948Z",
+ "geradoEm": "2026-12-19T19:08:56.263Z",
  "eventos": [
+  {
+   "id": 305241,
+   "name": "1ª MARECHAL FLORIANO NIGHT RUN - 2026",
+   "path": "20261219-1a-marechal-floriano-night-run-2026-marechal-floriano-1062",
+   "date": "2026-12-19",
+   "city": "Marechal Floriano",
+   "uf": "ES",
+   "photos": 0,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/logos/20261215164051460bc2ee-logo-305241.png",
+    "kind": "logo"
+   },
+   "store": "bilate"
+  },
+  {
+   "id": 316812,
+   "name": "CORRIDA E CAMINHADA NATAL DE ENCANTOS 2026 - VITÓRIA",
+   "path": "20261219-corrida-e-caminhada-natal-de-encantos-2026-vitoria-vitoria-620",
+   "date": "2026-12-19",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 0,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/logos/20261215154833e44c96a6-logo-316812.png",
+    "kind": "logo"
+   },
+   "store": "ppbi"
+  },
+  {
+   "id": 319832,
+   "name": "TREINOS ORLA DE CAMBURI - SÁBADO 19-12-2026 - MANHÃ",
+   "path": "20261219-treinos-orla-de-camburi-sabado-19-12-2026-manha-vitoria-15796",
+   "date": "2026-12-19",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 300539,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/banners/20261214104446capa.jpg",
+    "kind": "photo"
+   },
+   "store": "ppbi"
+  },
+  {
+   "id": 319819,
+   "name": "TREINOS NOTURNO ORLA DE CAMBURI - SEXTA 18-12-2026 - TARDE E NOITE",
+   "path": "20261218-treinos-noturno-orla-de-camburi-sexta-18-12-2026-tarde-e-noite-vitoria-15796",
+   "date": "2026-12-18",
+   "city": "Vitória",
+   "uf": "ES",
+   "photos": 55561,
+   "cover": {
+    "url": "https://cdn.focoradical.com.br/newfoco/banners/20261214104220capa.jpg",
+    "kind": "photo"
+   },
+   "store": "bilate"
+  },
   {
    "id": 319794,
    "name": "TREINOS NOTURNO ORLA DE CAMBURI - QUINTA 17-12-2026 - TARDE E NOITE",
